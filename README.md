@@ -21,7 +21,7 @@ When I'm not training models, you'll find me teaching the next generation of dev
 -  **Learning**: Latest developments in LLMs and vector databases
 -  **Dreaming**: About AI systems that truly understand context and intent
 
-## 🛠️ My Toolkit
+## 🛠 My Toolkit
 
 ###  AI & Machine Learning
 <div align="left">
@@ -41,7 +41,7 @@ When I'm not training models, you'll find me teaching the next generation of dev
   <img src="https://img.shields.io/badge/🤖_OpenAI_API-412991?style=for-the-badge" alt="OpenAI" />
 </div>
 
-### 🗄 Vector Databases & Search
+###  Vector Databases & Search
 <div align="left">
   <img src="https://img.shields.io/badge/🔍_FAISS-0467DF?style=for-the-badge" alt="FAISS" />
   <img src="https://img.shields.io/badge/🌲_Pinecone-000000?style=for-the-badge" alt="Pinecone" />
@@ -98,7 +98,7 @@ My thesis project that applies ML to find shared genetic patterns between diseas
 
 ##  Professional Journey
 
-**🔬 Trainee AI Engineer** | Deep Minds Lab | *April 2025 – Present*  
+** Trainee AI Engineer** | Deep Minds Lab | *April 2025 – Present*  
 *Where I turn AI research into reality*
 -  Enhanced RAG systems with vector embeddings and semantic chunking
 -  Built autonomous AI agents using LangChain framework
@@ -109,7 +109,7 @@ My thesis project that applies ML to find shared genetic patterns between diseas
 *Shaping the next generation of tech innovators*
 -  Taught AI, Computer Networks, Database Management, Software Engineering
 -  Developed comprehensive course materials and organized AI workshops
-- 🌱 Mentored students in ML projects and practical AI implementations
+-  Mentored students in ML projects and practical AI implementations
 
 ##  Let's Connect!
 
